@@ -1,5 +1,9 @@
 # Änderungen
 
+## 2.3.0 (2026-11-29)
+- Fehler behoben: Der Schlüssel `card-mod-theme` muss exakt den Namen des Themes tragen („HW18 Ebenen“). Vorher stand dort ein anderer Name, deshalb griffen keine card-mod-Regeln (Kacheln, Menü, Kopfzeile).
+- Kacheln: aus = erhaben mit Hauch der Gruppenfarbe, an = eingedrückt, kräftig getönt, Symbol-Kreis stärker.
+
 ## 2.2.0 (2026-11-29)
 - Menü (Seitenleiste) und Kopfzeile mit Reitern im Ebenen-Stil: eigene Ebene mit Schatten, gewählter Menüpunkt und gewählter Reiter eingedrückt und getönt (über card-mod: card-mod-sidebar, card-mod-root, card-mod-top-app-bar-fixed). Kopfzeile und Menü liegen jetzt auf Ebene 2.
 

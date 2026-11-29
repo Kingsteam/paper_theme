@@ -17,10 +17,22 @@ HW18 Ebenen:
   ha-control-slider-border-radius: 14px
   ha-snackbar-border-radius: 14px
 
-  card-mod-theme: hw18-ebenen
+  card-mod-theme: HW18 Ebenen
   card-mod-card: |
     ha-card {
       transition: box-shadow 0.12s ease, background-color 0.12s ease;
+    }
+    /* Kachel aus: erhaben, nur ein Hauch der Gruppenfarbe */
+    ha-card:has(> ha-tile-container) {
+      background: color-mix(in srgb, var(--tile-color, var(--state-inactive-color)) var(--hw18-tint-off), var(--hw18-l3)) !important;
+      box-shadow: var(--hw18-raised) !important;
+      border-radius: 12px !important;
+    }
+    ha-tile-icon {
+      --tile-icon-opacity: 0.12;
+    }
+    ha-card.active ha-tile-icon {
+      --tile-icon-opacity: 0.38;
     }
     /* Kachel an: eingedrückt und kräftig in der Gruppenfarbe */
     ha-card.active {
