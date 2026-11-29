@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.2.0 (2026-11-29)
+- Menü (Seitenleiste) und Kopfzeile mit Reitern im Ebenen-Stil: eigene Ebene mit Schatten, gewählter Menüpunkt und gewählter Reiter eingedrückt und getönt (über card-mod: card-mod-sidebar, card-mod-root, card-mod-top-app-bar-fixed). Kopfzeile und Menü liegen jetzt auf Ebene 2.
+
 ## 2.1.0 (2026-11-29)
 - Ebenen-Stil jetzt durchgängig: Dropdown-Listen, Menüs, Dialoge, Textfelder, Schalter, Reiter und obere Leiste über Variablen aller Bauteil-Generationen (Web Awesome, Material 3, Material 1) auf das Design gelegt. Nicht alle Bauteile lassen sich über Variablen formen; Reste meldet bitte Tablets.
 

@@ -30,6 +30,49 @@ HW18 Ebenen:
     ha-card:active {
       box-shadow: var(--hw18-pressed) !important;
     }
+  card-mod-root: |
+    /* Kopfzeile: eigene Ebene, erhaben; gewählter Reiter wie ein eingedrückter Knopf */
+    .header {
+      background: var(--hw18-l1) !important;
+      box-shadow: 0 6px 14px -6px var(--hw18-sh), inset 0 -1px 0 var(--hw18-edge) !important;
+    }
+    ha-tab-group-tab {
+      font-weight: 600;
+    }
+    ha-tab-group-tab[aria-selected="true"] {
+      font-weight: 700;
+      background: var(--hw18-l2);
+      border-radius: 12px 12px 0 0;
+      box-shadow: var(--hw18-pressed);
+    }
+  card-mod-sidebar: |
+    /* Menü: eigene Ebene mit Schatten rechts, gewählter Eintrag eingedrückt und getönt */
+    :host {
+      background: var(--hw18-l1) !important;
+      box-shadow: 6px 0 14px -6px var(--hw18-sh), inset -1px 0 0 var(--hw18-edge) !important;
+    }
+    .menu {
+      border-bottom: 1px solid var(--hw18-edge) !important;
+    }
+    ha-list-item-button {
+      border-radius: 12px !important;
+    }
+    ha-list-item-button.selected {
+      background: color-mix(in srgb, var(--accent-color) 20%, var(--hw18-l1)) !important;
+      box-shadow: var(--hw18-pressed) !important;
+    }
+    ha-list-item-button.selected::before {
+      opacity: 0 !important;
+    }
+  card-mod-top-app-bar-fixed: |
+    .top-app-bar {
+      background: var(--hw18-l1) !important;
+      box-shadow: 0 6px 14px -6px var(--hw18-sh), inset 0 -1px 0 var(--hw18-edge) !important;
+    }
+  card-mod-more-info: |
+    ha-dialog, ha-md-dialog, ha-wa-dialog {
+      --dialog-box-shadow: var(--hw18-raised-hi);
+    }
   modes:
     light:
       hw18-l0: '#DDD5C2'
@@ -72,7 +115,7 @@ HW18 Ebenen:
       rgb-primary-color: 30, 26, 21
       rgb-accent-color: 184, 116, 0
       mdc-theme-primary: '#1E1A15'
-      app-header-background-color: '#DDD5C2'
+      app-header-background-color: '#EBE5D6'
       app-header-text-color: '#1E1A15'
       app-header-selection-bar-color: '#B87400'
       app-header-edit-background-color: '#F7F3E9'
@@ -363,7 +406,7 @@ HW18 Ebenen:
       rgb-primary-color: 240, 236, 229
       rgb-accent-color: 240, 182, 80
       mdc-theme-primary: '#F0ECE5'
-      app-header-background-color: '#2A2723'
+      app-header-background-color: '#363229'
       app-header-text-color: '#F0ECE5'
       app-header-selection-bar-color: '#F0B650'
       app-header-edit-background-color: '#423E37'
