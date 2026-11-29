@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.1.0 (2026-11-29)
+- Ebenen-Stil jetzt durchgängig: Dropdown-Listen, Menüs, Dialoge, Textfelder, Schalter, Reiter und obere Leiste über Variablen aller Bauteil-Generationen (Web Awesome, Material 3, Material 1) auf das Design gelegt. Nicht alle Bauteile lassen sich über Variablen formen; Reste meldet bitte Tablets.
+
 ## 2.0.0 (2026-11-29)
 - Neues Theme **HW18 Ebenen** (`themes/hw18-ebenen.yaml`) nach GUI-Konzept Version 2: vier Ebenen, Licht links oben, eingedrückt = gedrückt/an, kräftigere Kontraste, wärmeres und helleres Dunkel, Textur nur auf der Seite, eigene `--hw18-*`-Variablen. „HW18 Papier“ bleibt unverändert.
 
