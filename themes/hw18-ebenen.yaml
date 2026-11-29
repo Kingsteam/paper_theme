@@ -1,0 +1,317 @@
+# Theme „HW18 Ebenen“ (GUI-Konzept Version 2, 29.11.2026)
+# Hell = Papier mit Faser, dunkel = warmes Grau mit Korn. Vier Ebenen (Seite, Bereich, wichtiger Bereich, Element),
+# Licht von links oben, gedrückt = eingedrückt, Farbe nur für Symbole und Zustände.
+# Regeln und Werte: gemeinsam/GUI-KONZEPT.md (Abschnitt 0) im Haus-Repo, Referenz gui-stilvorgabe-v2.html.
+# Eigene Variablen für Dashboards und Apps: --hw18-l0 … --hw18-l3, --hw18-text(-2/-3), --hw18-edge, --hw18-hl, --hw18-sh(-s),
+#   --hw18-raised / --hw18-raised-hi / --hw18-raised-s (erhaben), --hw18-pressed / --hw18-well (eingedrückt),
+#   --hw18-tint-off / --hw18-tint-on, --hw18-ok / -warn / -bad / -info, --hw18-on-solid.
+# Abgeleitet vom Theme „HW18 Papier“ (Graphite Theme 2.7.6, (c) 2022 Tilman Griesel, MIT). Siehe NOTICE.md.
+HW18 Ebenen:
+  ha-card-border-width: 1px
+  ha-card-border-radius: 16px
+  ha-dialog-border-radius: 20px
+  feature-height: 44px
+  feature-border-radius: 12px
+  ha-button-border-radius: 12px
+  ha-control-button-border-radius: 12px
+  ha-control-slider-border-radius: 14px
+  ha-snackbar-border-radius: 14px
+
+  card-mod-theme: hw18-ebenen
+  card-mod-card: |
+    ha-card {
+      transition: box-shadow 0.12s ease, background-color 0.12s ease;
+    }
+    /* Kachel an: eingedrückt und kräftig in der Gruppenfarbe */
+    ha-card.active {
+      background: color-mix(in srgb, var(--tile-color, var(--state-active-color)) var(--hw18-tint-on), var(--hw18-l2)) !important;
+      box-shadow: var(--hw18-pressed), inset 0 0 0 2px color-mix(in srgb, var(--tile-color, var(--state-active-color)) 60%, transparent) !important;
+    }
+    ha-card:active {
+      box-shadow: var(--hw18-pressed) !important;
+    }
+  modes:
+    light:
+      hw18-l0: '#DDD5C2'
+      hw18-l1: '#EBE5D6'
+      hw18-l2: '#F7F3E9'
+      hw18-l3: '#FFFEFA'
+      hw18-text: '#1E1A15'
+      hw18-text-2: '#544C41'
+      hw18-text-3: '#82786A'
+      hw18-edge: 'rgba(82,62,30,0.24)'
+      hw18-hl: 'rgba(255,255,255,0.95)'
+      hw18-sh: 'rgba(80,60,28,0.34)'
+      hw18-sh-s: 'rgba(80,60,28,0.22)'
+      hw18-tint-off: '5%'
+      hw18-tint-on: '30%'
+      hw18-ok: '#1B7A3A'
+      hw18-warn: '#B04A00'
+      hw18-bad: '#B3261E'
+      hw18-info: '#1760B0'
+      hw18-on-solid: '#FFFFFF'
+      hw18-raised: '-2px -2px 5px rgba(255,255,255,0.95), 4px 4px 10px rgba(80,60,28,0.34), inset 0 0 0 1px rgba(82,62,30,0.24)'
+      hw18-raised-hi: '-3px -3px 7px rgba(255,255,255,0.95), 6px 6px 14px rgba(80,60,28,0.34), inset 0 0 0 1px rgba(82,62,30,0.24)'
+      hw18-raised-s: '-1px -1px 3px rgba(255,255,255,0.95), 2px 2px 5px rgba(80,60,28,0.22), inset 0 0 0 1px rgba(82,62,30,0.24)'
+      hw18-pressed: 'inset 3px 3px 7px rgba(80,60,28,0.34), inset -2px -2px 4px rgba(255,255,255,0.95), inset 0 0 0 1px rgba(82,62,30,0.24)'
+      hw18-well: 'inset 2px 2px 6px rgba(80,60,28,0.22), inset -2px -2px 4px rgba(255,255,255,0.95), inset 0 0 0 1px rgba(82,62,30,0.24)'
+      primary-background-color: '#DDD5C2'
+      secondary-background-color: '#EBE5D6'
+      lovelace-background: 'url("data:image/svg+xml;utf8,<svg xmlns=''http://www.w3.org/2000/svg'' width=''220'' height=''220''><filter id=''p''><feTurbulence type=''fractalNoise'' baseFrequency=''0.75 0.5'' numOctaves=''3'' seed=''4''/><feColorMatrix values=''0 0 0 0 0.40  0 0 0 0 0.32  0 0 0 0 0.20  0 0 0 0.55 -0.08''/></filter><rect width=''100%'' height=''100%'' filter=''url(%23p)''/></svg>"), #DDD5C2'
+      card-background-color: '#F7F3E9'
+      ha-card-background: '#F7F3E9'
+      ha-card-border-color: 'rgba(82,62,30,0.24)'
+      ha-card-box-shadow: '-3px -3px 7px rgba(255,255,255,0.95), 6px 6px 14px rgba(80,60,28,0.34)'
+      divider-color: 'rgba(82,62,30,0.24)'
+      primary-text-color: '#1E1A15'
+      secondary-text-color: '#544C41'
+      disabled-text-color: '#82786A'
+      text-primary-color: '#FFFFFF'
+      primary-color: '#1E1A15'
+      accent-color: '#B87400'
+      rgb-primary-color: 30, 26, 21
+      rgb-accent-color: 184, 116, 0
+      mdc-theme-primary: '#1E1A15'
+      app-header-background-color: '#DDD5C2'
+      app-header-text-color: '#1E1A15'
+      app-header-selection-bar-color: '#B87400'
+      app-header-edit-background-color: '#F7F3E9'
+      app-header-edit-text-color: '#1E1A15'
+      sidebar-background-color: '#EBE5D6'
+      sidebar-text-color: '#544C41'
+      sidebar-icon-color: '#544C41'
+      sidebar-selected-text-color: '#1E1A15'
+      sidebar-selected-icon-color: '#B87400'
+      sidebar-selected-background-color: '#FFFEFA'
+      state-icon-color: '#544C41'
+      state-inactive-color: '#82786A'
+      state-active-color: '#B87400'
+      state-light-active-color: '#B87400'
+      state-light-inactive-color: '#82786A'
+      state-switch-active-color: '#0F766E'
+      state-switch-inactive-color: '#82786A'
+      state-input_boolean-active-color: '#B87400'
+      state-input_boolean-inactive-color: '#82786A'
+      state-script-active-color: '#6B46B5'
+      state-script-inactive-color: '#82786A'
+      state-lock-locked-color: '#1B7A3A'
+      state-lock-unlocked-color: '#C2410C'
+      state-lock-jammed-color: '#B3261E'
+      state-lock-open-color: '#C2410C'
+      state-lock-opening-color: '#B87400'
+      state-lock-locking-color: '#B87400'
+      state-binary_sensor-active-color: '#B87400'
+      state-binary_sensor-inactive-color: '#82786A'
+      state-climate-heat-color: '#C2410C'
+      state-climate-cool-color: '#1760B0'
+      state-climate-auto-color: '#1B7A3A'
+      state-climate-off-color: '#82786A'
+      state-alarm_control_panel-disarmed-color: '#0F766E'
+      state-alarm_control_panel-armed_away-color: '#0F766E'
+      state-alarm_control_panel-armed_home-color: '#0F766E'
+      state-alarm_control_panel-armed_night-color: '#0F766E'
+      state-alarm_control_panel-triggered-color: '#B3261E'
+      error-color: '#B3261E'
+      warning-color: '#B04A00'
+      success-color: '#1B7A3A'
+      info-color: '#1760B0'
+      switch-checked-color: '#0F766E'
+      switch-checked-button-color: '#FFFEFA'
+      switch-checked-track-color: '#0F766E'
+      switch-unchecked-color: '#FFFEFA'
+      switch-unchecked-button-color: '#FFFEFA'
+      switch-unchecked-track-color: '#82786A'
+      slider-color: '#B87400'
+      slider-bar-color: '#B87400'
+      slider-track-color: '#DDD5C2'
+      paper-slider-active-color: '#B87400'
+      paper-slider-container-color: '#DDD5C2'
+      input-fill-color: '#DDD5C2'
+      mdc-text-field-fill-color: '#DDD5C2'
+      input-idle-line-color: 'rgba(82,62,30,0.24)'
+      input-ink-color: '#1E1A15'
+      ha-dialog-surface-background: '#F7F3E9'
+      mdc-theme-surface: '#F7F3E9'
+      dialog-box-shadow: '-3px -3px 7px rgba(255,255,255,0.95), 8px 8px 24px rgba(80,60,28,0.34)'
+      markdown-code-background-color: '#EBE5D6'
+      table-row-background-color: '#F7F3E9'
+      table-row-alternative-background-color: '#EBE5D6'
+      code-editor-background-color: '#EBE5D6'
+      rgb-amber-color: 184, 116, 0
+      amber-color: rgb(184, 116, 0)
+      rgb-yellow-color: 184, 116, 0
+      yellow-color: rgb(184, 116, 0)
+      rgb-orange-color: 194, 65, 12
+      orange-color: rgb(194, 65, 12)
+      rgb-deep-orange-color: 194, 65, 12
+      deep-orange-color: rgb(194, 65, 12)
+      rgb-green-color: 27, 122, 58
+      green-color: rgb(27, 122, 58)
+      rgb-purple-color: 107, 70, 181
+      purple-color: rgb(107, 70, 181)
+      rgb-deep-purple-color: 107, 70, 181
+      deep-purple-color: rgb(107, 70, 181)
+      rgb-blue-color: 23, 96, 176
+      blue-color: rgb(23, 96, 176)
+      rgb-pink-color: 184, 50, 111
+      pink-color: rgb(184, 50, 111)
+      rgb-teal-color: 15, 118, 110
+      teal-color: rgb(15, 118, 110)
+      rgb-red-color: 179, 38, 30
+      red-color: rgb(179, 38, 30)
+      rgb-light-green-color: 79, 110, 69
+      light-green-color: rgb(79, 110, 69)
+      rgb-lime-color: 138, 100, 32
+      lime-color: rgb(138, 100, 32)
+      rgb-brown-color: 147, 84, 60
+      brown-color: rgb(147, 84, 60)
+      rgb-indigo-color: 98, 84, 138
+      indigo-color: rgb(98, 84, 138)
+      rgb-blue-grey-color: 138, 78, 99
+      blue-grey-color: rgb(138, 78, 99)
+      rgb-light-blue-color: 69, 106, 133
+      light-blue-color: rgb(69, 106, 133)
+      rgb-cyan-color: 63, 110, 102
+      cyan-color: rgb(63, 110, 102)
+    dark:
+      hw18-l0: '#2A2723'
+      hw18-l1: '#363229'
+      hw18-l2: '#423E37'
+      hw18-l3: '#504B43'
+      hw18-text: '#F0ECE5'
+      hw18-text-2: '#C4BCB0'
+      hw18-text-3: '#978F83'
+      hw18-edge: 'rgba(255,236,210,0.13)'
+      hw18-hl: 'rgba(255,238,215,0.12)'
+      hw18-sh: 'rgba(0,0,0,0.5)'
+      hw18-sh-s: 'rgba(0,0,0,0.34)'
+      hw18-tint-off: '8%'
+      hw18-tint-on: '36%'
+      hw18-ok: '#7BD99A'
+      hw18-warn: '#F5A25A'
+      hw18-bad: '#FF8F85'
+      hw18-info: '#7DB8F2'
+      hw18-on-solid: '#1A1816'
+      hw18-raised: '-2px -2px 5px rgba(255,238,215,0.12), 4px 4px 10px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,236,210,0.13)'
+      hw18-raised-hi: '-3px -3px 7px rgba(255,238,215,0.12), 6px 6px 14px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,236,210,0.13)'
+      hw18-raised-s: '-1px -1px 3px rgba(255,238,215,0.12), 2px 2px 5px rgba(0,0,0,0.34), inset 0 0 0 1px rgba(255,236,210,0.13)'
+      hw18-pressed: 'inset 3px 3px 7px rgba(0,0,0,0.5), inset -2px -2px 4px rgba(255,238,215,0.12), inset 0 0 0 1px rgba(255,236,210,0.13)'
+      hw18-well: 'inset 2px 2px 6px rgba(0,0,0,0.34), inset -2px -2px 4px rgba(255,238,215,0.12), inset 0 0 0 1px rgba(255,236,210,0.13)'
+      primary-background-color: '#2A2723'
+      secondary-background-color: '#363229'
+      lovelace-background: 'url("data:image/svg+xml;utf8,<svg xmlns=''http://www.w3.org/2000/svg'' width=''200'' height=''200''><filter id=''p''><feTurbulence type=''fractalNoise'' baseFrequency=''0.7'' numOctaves=''3'' seed=''9''/><feColorMatrix values=''0 0 0 0 1  0 0 0 0 0.93  0 0 0 0 0.82  0 0 0 0.24 -0.02''/></filter><rect width=''100%'' height=''100%'' filter=''url(%23p)''/></svg>"), #2A2723'
+      card-background-color: '#423E37'
+      ha-card-background: '#423E37'
+      ha-card-border-color: 'rgba(255,236,210,0.13)'
+      ha-card-box-shadow: '-3px -3px 7px rgba(255,238,215,0.12), 6px 6px 14px rgba(0,0,0,0.5)'
+      divider-color: 'rgba(255,236,210,0.13)'
+      primary-text-color: '#F0ECE5'
+      secondary-text-color: '#C4BCB0'
+      disabled-text-color: '#978F83'
+      text-primary-color: '#1A1816'
+      primary-color: '#F0ECE5'
+      accent-color: '#F0B650'
+      rgb-primary-color: 240, 236, 229
+      rgb-accent-color: 240, 182, 80
+      mdc-theme-primary: '#F0ECE5'
+      app-header-background-color: '#2A2723'
+      app-header-text-color: '#F0ECE5'
+      app-header-selection-bar-color: '#F0B650'
+      app-header-edit-background-color: '#423E37'
+      app-header-edit-text-color: '#F0ECE5'
+      sidebar-background-color: '#363229'
+      sidebar-text-color: '#C4BCB0'
+      sidebar-icon-color: '#C4BCB0'
+      sidebar-selected-text-color: '#F0ECE5'
+      sidebar-selected-icon-color: '#F0B650'
+      sidebar-selected-background-color: '#504B43'
+      state-icon-color: '#C4BCB0'
+      state-inactive-color: '#978F83'
+      state-active-color: '#F0B650'
+      state-light-active-color: '#F0B650'
+      state-light-inactive-color: '#978F83'
+      state-switch-active-color: '#58CCC5'
+      state-switch-inactive-color: '#978F83'
+      state-input_boolean-active-color: '#F0B650'
+      state-input_boolean-inactive-color: '#978F83'
+      state-script-active-color: '#B093E6'
+      state-script-inactive-color: '#978F83'
+      state-lock-locked-color: '#6ACB8B'
+      state-lock-unlocked-color: '#F4915A'
+      state-lock-jammed-color: '#FF8F85'
+      state-lock-open-color: '#F4915A'
+      state-lock-opening-color: '#F0B650'
+      state-lock-locking-color: '#F0B650'
+      state-binary_sensor-active-color: '#F0B650'
+      state-binary_sensor-inactive-color: '#978F83'
+      state-climate-heat-color: '#F4915A'
+      state-climate-cool-color: '#78B4F0'
+      state-climate-auto-color: '#6ACB8B'
+      state-climate-off-color: '#978F83'
+      state-alarm_control_panel-disarmed-color: '#58CCC5'
+      state-alarm_control_panel-armed_away-color: '#58CCC5'
+      state-alarm_control_panel-armed_home-color: '#58CCC5'
+      state-alarm_control_panel-armed_night-color: '#58CCC5'
+      state-alarm_control_panel-triggered-color: '#FF8F85'
+      error-color: '#FF8F85'
+      warning-color: '#F5A25A'
+      success-color: '#7BD99A'
+      info-color: '#7DB8F2'
+      switch-checked-color: '#58CCC5'
+      switch-checked-button-color: '#504B43'
+      switch-checked-track-color: '#58CCC5'
+      switch-unchecked-color: '#504B43'
+      switch-unchecked-button-color: '#504B43'
+      switch-unchecked-track-color: '#978F83'
+      slider-color: '#F0B650'
+      slider-bar-color: '#F0B650'
+      slider-track-color: '#2A2723'
+      paper-slider-active-color: '#F0B650'
+      paper-slider-container-color: '#2A2723'
+      input-fill-color: '#2A2723'
+      mdc-text-field-fill-color: '#2A2723'
+      input-idle-line-color: 'rgba(255,236,210,0.13)'
+      input-ink-color: '#F0ECE5'
+      ha-dialog-surface-background: '#423E37'
+      mdc-theme-surface: '#423E37'
+      dialog-box-shadow: '-3px -3px 7px rgba(255,238,215,0.12), 8px 8px 24px rgba(0,0,0,0.5)'
+      markdown-code-background-color: '#363229'
+      table-row-background-color: '#423E37'
+      table-row-alternative-background-color: '#363229'
+      code-editor-background-color: '#363229'
+      rgb-amber-color: 240, 182, 80
+      amber-color: rgb(240, 182, 80)
+      rgb-yellow-color: 240, 182, 80
+      yellow-color: rgb(240, 182, 80)
+      rgb-orange-color: 244, 145, 90
+      orange-color: rgb(244, 145, 90)
+      rgb-deep-orange-color: 244, 145, 90
+      deep-orange-color: rgb(244, 145, 90)
+      rgb-green-color: 106, 203, 139
+      green-color: rgb(106, 203, 139)
+      rgb-purple-color: 176, 147, 230
+      purple-color: rgb(176, 147, 230)
+      rgb-deep-purple-color: 176, 147, 230
+      deep-purple-color: rgb(176, 147, 230)
+      rgb-blue-color: 120, 180, 240
+      blue-color: rgb(120, 180, 240)
+      rgb-pink-color: 239, 134, 179
+      pink-color: rgb(239, 134, 179)
+      rgb-teal-color: 88, 204, 197
+      teal-color: rgb(88, 204, 197)
+      rgb-red-color: 255, 143, 133
+      red-color: rgb(255, 143, 133)
+      rgb-light-green-color: 181, 208, 166
+      light-green-color: rgb(181, 208, 166)
+      rgb-lime-color: 230, 198, 140
+      lime-color: rgb(230, 198, 140)
+      rgb-brown-color: 231, 179, 157
+      brown-color: rgb(231, 179, 157)
+      rgb-indigo-color: 201, 189, 234
+      indigo-color: rgb(201, 189, 234)
+      rgb-blue-grey-color: 230, 179, 195
+      blue-grey-color: rgb(230, 179, 195)
+      rgb-light-blue-color: 169, 198, 222
+      light-blue-color: rgb(169, 198, 222)
+      rgb-cyan-color: 162, 211, 201
+      cyan-color: rgb(162, 211, 201)

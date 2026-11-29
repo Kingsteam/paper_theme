@@ -1,4 +1,20 @@
-# HW18 Papier
+# HW18 Papier und HW18 Ebenen
+
+Dieses Repository enthält zwei Themes: **HW18 Papier** (Version 1, flach) und **HW18 Ebenen** (GUI-Konzept Version 2, der neue Standard).
+
+## HW18 Ebenen (neu, 29.11.2026)
+
+Datei `themes/hw18-ebenen.yaml`. Hell = Papier mit Faser, dunkel = warmes Grau mit Korn.
+
+- **Vier Ebenen:** Seite, Bereich, wichtiger Bereich, Element. Je wichtiger, desto heller und höher. Zwischen den Ebenen immer ein sichtbarer Helligkeitsunterschied.
+- **Licht von links oben:** Highlight oben links, Schatten unten rechts. Gedrückt oder aktiv = eingedrückt (Schatten innen).
+- **Farbe nur für Symbole und Zustände:** aus neutral, an kräftig in der Gruppenfarbe; Kacheln an sind getönt und eingedrückt (über `card-mod`, Theme-Schlüssel `card-mod-card`).
+- **Textur nur auf der Seite** (`lovelace-background`), nicht auf Karten.
+- **Eigene Variablen** für Dashboards und Apps: `--hw18-l0` … `--hw18-l3`, `--hw18-text`, `--hw18-text-2`, `--hw18-text-3`, `--hw18-edge`, `--hw18-hl`, `--hw18-sh`, `--hw18-raised`, `--hw18-raised-hi`, `--hw18-raised-s`, `--hw18-pressed`, `--hw18-well`, `--hw18-tint-off`, `--hw18-tint-on`, `--hw18-ok`, `--hw18-warn`, `--hw18-bad`, `--hw18-info`.
+- **Voraussetzung:** `card-mod` (HACS) für die getönten, eingedrückten Kacheln. Ohne card-mod gilt der Rest des Themes trotzdem.
+- **Regeln und Referenz:** `gemeinsam/GUI-KONZEPT.md` (Abschnitt 0) im Haus-Repo.
+
+## HW18 Papier (Version 1)
 
 Home-Assistant-Theme mit zwei Modi:
 
