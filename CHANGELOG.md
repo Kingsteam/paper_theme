@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.6.0 (2026-11-30)
+- Reiter-Leiste unten statt oben (CSS im Browser geprüft).
+
 ## 2.5.0 (2026-11-30)
 - Schalter und Checkbox wie in der Designvorlage: Bahn tief (eingedrückt), Knopf erhöht, an = getönt (ha-switch- und ha-checkbox-Variablen).
 
