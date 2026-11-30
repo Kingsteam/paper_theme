@@ -1,7 +1,7 @@
 # Änderungen
 
-## 2.9.0 (2026-11-30)
-- Kopfzeile (Uhr und Chips, erste Sektion) bleibt beim Scrollen oben stehen, mit Schatten nach unten (card-mod-root-yaml).
+## 2.9.1 (2026-11-30)
+- 2.9.0 zurückgenommen: der Schlüssel card-mod-root-yaml wurde von card-mod nicht verstanden, die Leiste unten fiel aus. Stand wie 2.8.0.
 
 ## 2.8.0 (2026-11-30)
 - Reiter-Leiste: ab 760 px Breite Symbol links und Wort rechts (17 px), darunter wie bisher Symbol über Wort. Wort nicht mehr in Großschreibung gezwungen.
