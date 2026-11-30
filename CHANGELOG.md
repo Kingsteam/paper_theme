@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.5.0 (2026-11-30)
+- Schalter und Checkbox wie in der Designvorlage: Bahn tief (eingedrückt), Knopf erhöht, an = getönt (ha-switch- und ha-checkbox-Variablen).
+
 ## 2.4.0 (2026-11-30)
 - Reiter in der Kopfzeile: Beschriftung unter dem Symbol, klein (11 px). Der Text kommt von der Karte keep-texts-in-tabs (im Dashboard `keep_texts_in_tabs` einschalten).
 
