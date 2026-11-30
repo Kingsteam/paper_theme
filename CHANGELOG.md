@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.9.3 (2026-11-30)
+- Kopfzeile (Uhr und Chips) bleibt beim Scrollen oben stehen, Schatten nach unten. Auswahl der Ansicht jetzt mit dem richtigen Selektor (`hui-view $ hui-sections-view $`).
+
 ## 2.9.2 (2026-11-30)
 - Stand wie 2.9.1 (nur neu ausgeliefert).
 
