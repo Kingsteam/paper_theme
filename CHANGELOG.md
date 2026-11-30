@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.9.6 (2026-11-30)
+- Wieder `card-mod-root` (Hauptblock). `card-mod-root-yaml` bleibt als leere Zeichenkette stehen, weil Home Assistant gestrichene Schlüssel nicht entfernt.
+
 ## 2.9.5 (2026-11-30)
 - card-mod-root-yaml nur mit dem Hauptblock (`.`), ohne Selektor-Kette. Home Assistant entfernt gestrichene Theme-Schlüssel nicht beim Neuladen, darum wird der Schlüssel überschrieben statt gelöscht.
 
