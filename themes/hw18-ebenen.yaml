@@ -51,6 +51,19 @@ HW18 Ebenen:
     ha-tab-group-tab {
       font-weight: 600;
     }
+    /* Beschriftung unter dem Symbol (Text kommt von keep-texts-in-tabs) */
+    ha-tab-group-tab::part(base) {
+      flex-direction: column !important;
+      gap: 0 !important;
+      padding: 4px 10px !important;
+    }
+    ha-tab-group-tab span {
+      display: block;
+      font-size: 11px !important;
+      line-height: 1.1 !important;
+      margin: 0 !important;
+      text-align: center;
+    }
     ha-tab-group-tab[aria-selected="true"] {
       font-weight: 700;
       background: var(--hw18-l2);

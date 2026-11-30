@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.4.0 (2026-11-30)
+- Reiter in der Kopfzeile: Beschriftung unter dem Symbol, klein (11 px). Der Text kommt von der Karte keep-texts-in-tabs (im Dashboard `keep_texts_in_tabs` einschalten).
+
 ## 2.3.0 (2026-11-29)
 - Fehler behoben: Der Schlüssel `card-mod-theme` muss exakt den Namen des Themes tragen („HW18 Ebenen“). Vorher stand dort ein anderer Name, deshalb griffen keine card-mod-Regeln (Kacheln, Menü, Kopfzeile).
 - Kacheln: aus = erhaben mit Hauch der Gruppenfarbe, an = eingedrückt, kräftig getönt, Symbol-Kreis stärker.
