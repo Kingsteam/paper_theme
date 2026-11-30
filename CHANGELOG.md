@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.0.1 (2026-11-30)
+- Datei mit Auffüllzeilen am Ende, damit sie größer ist als der letzte installierte Stand (der Marketplace überschreibt sonst nicht). Inhalt wie 2.9.6.
+
 ## 3.0.0 (2026-11-30)
 - Wie 2.9.6: card-mod-root (Reiter-Leiste unten, Beschriftung), kein card-mod-root-yaml mehr. Nur zur Auslieferung neu veröffentlicht.
 
