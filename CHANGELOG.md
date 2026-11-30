@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.9.4 (2026-11-30)
+- card-mod-root-yaml wieder entfernt (card-mod wendete damit gar nichts an). Reiter-Leiste unten und Beschriftung wie 2.8.0.
+
 ## 2.9.3 (2026-11-30)
 - Kopfzeile (Uhr und Chips) bleibt beim Scrollen oben stehen, Schatten nach unten. Auswahl der Ansicht jetzt mit dem richtigen Selektor (`hui-view $ hui-sections-view $`).
 
