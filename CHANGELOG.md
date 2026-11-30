@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.7.0 (2026-11-30)
+- Reiter-Leiste unten wie in der Designvorlage: Symbol über dem Wort, Gruppenfarbe je Reiter, gewählt eingedrückt und getönt.
+
 ## 2.6.0 (2026-11-30)
 - Reiter-Leiste unten statt oben (CSS im Browser geprüft).
 
