@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.0.0 (2026-11-30)
+- Wie 2.9.6: card-mod-root (Reiter-Leiste unten, Beschriftung), kein card-mod-root-yaml mehr. Nur zur Auslieferung neu veröffentlicht.
+
 ## 2.9.6 (2026-11-30)
 - Wieder `card-mod-root` (Hauptblock). `card-mod-root-yaml` bleibt als leere Zeichenkette stehen, weil Home Assistant gestrichene Schlüssel nicht entfernt.
 
