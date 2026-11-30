@@ -42,103 +42,104 @@ HW18 Ebenen:
     ha-card:active {
       box-shadow: var(--hw18-pressed) !important;
     }
-  card-mod-root: |
-    /* Kopfzeile: eigene Ebene, erhaben; gewählter Reiter wie ein eingedrückter Knopf */
-    .header {
-      background: var(--hw18-l1) !important;
-      box-shadow: 0 6px 14px -6px var(--hw18-sh), inset 0 -1px 0 var(--hw18-edge) !important;
-    }
-    /* Reiter-Leiste unten wie in der Designvorlage (Orte / Geräte / Szenen / System): Symbol über Wort, jeder Reiter in seiner Gruppenfarbe, gewählt = eingedrückt + getönt */
-    .header {
-      bottom: 0 !important;
-      top: auto !important;
-      border-radius: 18px 18px 0 0 !important;
-      background: var(--hw18-l2) !important;
-      box-shadow: -2px -2px 5px var(--hw18-hl), 3px -3px 9px var(--hw18-sh), inset 0 0 0 1px var(--hw18-edge) !important;
-    }
-    hui-view-container, #view {
-      padding-top: 0 !important;
-      padding-bottom: calc(var(--header-height, 56px) + 24px) !important;
-    }
-    .toolbar {
-      height: auto !important;
-      padding: 6px !important;
-      gap: 4px !important;
-    }
-    ha-tab-group {
-      flex: 1 !important;
-    }
-    ha-tab-group-tab {
-      flex: 1 !important;
-      min-width: 0;
-      border-radius: 14px !important;
-      --c: var(--amber-color);
-    }
-    ha-tab-group-tab:nth-of-type(2) { --c: var(--teal-color); }
-    ha-tab-group-tab:nth-of-type(3) { --c: var(--purple-color); }
-    ha-tab-group-tab:nth-of-type(4) { --c: var(--blue-color); }
-    ha-tab-group-tab:nth-of-type(5) { --c: var(--pink-color); }
-    ha-tab-group-tab:nth-of-type(6) { --c: var(--green-color); }
-    ha-tab-group-tab::part(base) {
-      flex-direction: column !important;
-      justify-content: center;
-      gap: 3px !important;
-      height: 60px;
-      padding: 0 4px !important;
-    }
-    ha-tab-group-tab ha-icon {
-      color: var(--c);
-      --mdc-icon-size: 26px;
-    }
-    ha-tab-group-tab span {
-      font-size: 12px !important;
-    }
-    ha-tab-group-tab span {
-      text-transform: none !important;
-    }
-    /* Genug Platz (Tablet quer, Mac): Symbol links, Wort rechts, größere Schrift */
-    @media (min-width: 760px) {
+  card-mod-root-yaml: |
+    .: |
+      /* Kopfzeile: eigene Ebene, erhaben; gewählter Reiter wie ein eingedrückter Knopf */
+      .header {
+        background: var(--hw18-l1) !important;
+        box-shadow: 0 6px 14px -6px var(--hw18-sh), inset 0 -1px 0 var(--hw18-edge) !important;
+      }
+      /* Reiter-Leiste unten wie in der Designvorlage (Orte / Geräte / Szenen / System): Symbol über Wort, jeder Reiter in seiner Gruppenfarbe, gewählt = eingedrückt + getönt */
+      .header {
+        bottom: 0 !important;
+        top: auto !important;
+        border-radius: 18px 18px 0 0 !important;
+        background: var(--hw18-l2) !important;
+        box-shadow: -2px -2px 5px var(--hw18-hl), 3px -3px 9px var(--hw18-sh), inset 0 0 0 1px var(--hw18-edge) !important;
+      }
+      hui-view-container, #view {
+        padding-top: 0 !important;
+        padding-bottom: calc(var(--header-height, 56px) + 24px) !important;
+      }
+      .toolbar {
+        height: auto !important;
+        padding: 6px !important;
+        gap: 4px !important;
+      }
+      ha-tab-group {
+        flex: 1 !important;
+      }
+      ha-tab-group-tab {
+        flex: 1 !important;
+        min-width: 0;
+        border-radius: 14px !important;
+        --c: var(--amber-color);
+      }
+      ha-tab-group-tab:nth-of-type(2) { --c: var(--teal-color); }
+      ha-tab-group-tab:nth-of-type(3) { --c: var(--purple-color); }
+      ha-tab-group-tab:nth-of-type(4) { --c: var(--blue-color); }
+      ha-tab-group-tab:nth-of-type(5) { --c: var(--pink-color); }
+      ha-tab-group-tab:nth-of-type(6) { --c: var(--green-color); }
       ha-tab-group-tab::part(base) {
-        flex-direction: row !important;
-        gap: 10px !important;
-        height: 54px;
-        padding: 0 16px !important;
+        flex-direction: column !important;
+        justify-content: center;
+        gap: 3px !important;
+        height: 60px;
+        padding: 0 4px !important;
       }
       ha-tab-group-tab ha-icon {
-        --mdc-icon-size: 28px;
+        color: var(--c);
+        --mdc-icon-size: 26px;
       }
       ha-tab-group-tab span {
-        font-size: 17px !important;
+        font-size: 12px !important;
+      }
+      ha-tab-group-tab span {
+        text-transform: none !important;
+      }
+      /* Genug Platz (Tablet quer, Mac): Symbol links, Wort rechts, größere Schrift */
+      @media (min-width: 760px) {
+        ha-tab-group-tab::part(base) {
+          flex-direction: row !important;
+          gap: 10px !important;
+          height: 54px;
+          padding: 0 16px !important;
+        }
+        ha-tab-group-tab ha-icon {
+          --mdc-icon-size: 28px;
+        }
+        ha-tab-group-tab span {
+          font-size: 17px !important;
+          font-weight: 600;
+        }
+      }
+      ha-tab-group-tab[aria-selected="true"] {
+        background: color-mix(in srgb, var(--c) 18%, var(--hw18-l3)) !important;
+        box-shadow: inset 2px 2px 5px var(--hw18-sh-s), inset -2px -2px 4px var(--hw18-hl), inset 0 0 0 1.5px color-mix(in srgb, var(--c) 40%, transparent) !important;
+        border-radius: 14px !important;
+      }
+      ha-tab-group-tab {
         font-weight: 600;
       }
-    }
-    ha-tab-group-tab[aria-selected="true"] {
-      background: color-mix(in srgb, var(--c) 18%, var(--hw18-l3)) !important;
-      box-shadow: inset 2px 2px 5px var(--hw18-sh-s), inset -2px -2px 4px var(--hw18-hl), inset 0 0 0 1.5px color-mix(in srgb, var(--c) 40%, transparent) !important;
-      border-radius: 14px !important;
-    }
-    ha-tab-group-tab {
-      font-weight: 600;
-    }
-    /* Beschriftung unter dem Symbol (Text kommt von keep-texts-in-tabs) */
-    ha-tab-group-tab::part(base) {
-      flex-direction: column !important;
-      gap: 0 !important;
-      padding: 4px 10px !important;
-    }
-    ha-tab-group-tab span {
-      display: block;
-      font-size: 11px !important;
-      line-height: 1.1 !important;
-      margin: 0 !important;
-      text-align: center;
-    }
-    ha-tab-group-tab[aria-selected="true"] {
-      font-weight: 700;
-      background: var(--hw18-l2);
-      border-radius: 12px 12px 0 0;
-      box-shadow: var(--hw18-pressed);
-    }
+      /* Beschriftung unter dem Symbol (Text kommt von keep-texts-in-tabs) */
+      ha-tab-group-tab::part(base) {
+        flex-direction: column !important;
+        gap: 0 !important;
+        padding: 4px 10px !important;
+      }
+      ha-tab-group-tab span {
+        display: block;
+        font-size: 11px !important;
+        line-height: 1.1 !important;
+        margin: 0 !important;
+        text-align: center;
+      }
+      ha-tab-group-tab[aria-selected="true"] {
+        font-weight: 700;
+        background: var(--hw18-l2);
+        border-radius: 12px 12px 0 0;
+        box-shadow: var(--hw18-pressed);
+      }
   card-mod-sidebar: |
     /* Menü: eigene Ebene mit Schatten rechts, gewählter Eintrag eingedrückt und getönt */
     :host {
