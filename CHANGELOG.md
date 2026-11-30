@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.9.2 (2026-11-30)
+- Stand wie 2.9.1 (nur neu ausgeliefert).
+
 ## 2.9.1 (2026-11-30)
 - 2.9.0 zurückgenommen: der Schlüssel card-mod-root-yaml wurde von card-mod nicht verstanden, die Leiste unten fiel aus. Stand wie 2.8.0.
 
