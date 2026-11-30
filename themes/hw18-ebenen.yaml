@@ -93,6 +93,25 @@ HW18 Ebenen:
     ha-tab-group-tab span {
       font-size: 12px !important;
     }
+    ha-tab-group-tab span {
+      text-transform: none !important;
+    }
+    /* Genug Platz (Tablet quer, Mac): Symbol links, Wort rechts, größere Schrift */
+    @media (min-width: 760px) {
+      ha-tab-group-tab::part(base) {
+        flex-direction: row !important;
+        gap: 10px !important;
+        height: 54px;
+        padding: 0 16px !important;
+      }
+      ha-tab-group-tab ha-icon {
+        --mdc-icon-size: 28px;
+      }
+      ha-tab-group-tab span {
+        font-size: 17px !important;
+        font-weight: 600;
+      }
+    }
     ha-tab-group-tab[aria-selected="true"] {
       background: color-mix(in srgb, var(--c) 18%, var(--hw18-l3)) !important;
       box-shadow: inset 2px 2px 5px var(--hw18-sh-s), inset -2px -2px 4px var(--hw18-hl), inset 0 0 0 1.5px color-mix(in srgb, var(--c) 40%, transparent) !important;

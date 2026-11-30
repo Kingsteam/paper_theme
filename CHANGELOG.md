@@ -1,5 +1,8 @@
 # Änderungen
 
+## 2.8.0 (2026-11-30)
+- Reiter-Leiste: ab 760 px Breite Symbol links und Wort rechts (17 px), darunter wie bisher Symbol über Wort. Wort nicht mehr in Großschreibung gezwungen.
+
 ## 2.7.0 (2026-11-30)
 - Reiter-Leiste unten wie in der Designvorlage: Symbol über dem Wort, Gruppenfarbe je Reiter, gewählt eingedrückt und getönt.
 
