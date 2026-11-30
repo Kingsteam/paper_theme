@@ -43,7 +43,6 @@ HW18 Ebenen:
       box-shadow: var(--hw18-pressed) !important;
     }
   card-mod-root-yaml: ''
-  hw18-probe: '3.0.2'
   card-mod-root: |
     /* Kopfzeile: eigene Ebene, erhaben; gewählter Reiter wie ein eingedrückter Knopf */
     .header {

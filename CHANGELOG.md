@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.0.3 (2026-11-30)
+Stand wie 3.0.1, ohne Probe-Zeile. Kein neuer Inhalt.
+
 ## 3.0.1 (2026-11-30)
 - Datei mit Auffüllzeilen am Ende, damit sie größer ist als der letzte installierte Stand (der Marketplace überschreibt sonst nicht). Inhalt wie 2.9.6.
 
