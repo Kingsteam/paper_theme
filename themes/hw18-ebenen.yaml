@@ -48,6 +48,18 @@ HW18 Ebenen:
       background: var(--hw18-l1) !important;
       box-shadow: 0 6px 14px -6px var(--hw18-sh), inset 0 -1px 0 var(--hw18-edge) !important;
     }
+    /* Reiter als Leiste unten (wie in der Designvorlage) */
+    .header {
+      top: auto !important;
+      bottom: 0 !important;
+      border-radius: 18px 18px 0 0;
+      box-shadow: 0 -6px 14px -6px var(--hw18-sh), inset 0 1px 0 var(--hw18-edge) !important;
+    }
+    #view {
+      padding-top: 0 !important;
+      padding-bottom: calc(var(--header-height, 56px) + 12px) !important;
+      min-height: calc(100vh - var(--header-height, 56px)) !important;
+    }
     ha-tab-group-tab {
       font-weight: 600;
     }
