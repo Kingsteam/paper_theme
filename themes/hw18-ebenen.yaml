@@ -18,7 +18,7 @@ HW18 Ebenen:
   ha-snackbar-border-radius: 14px
 
   card-mod-theme: HW18 Ebenen
-  hw18-probe: '2.9.8'
+  hw18-probe: '2.9.9'
   card-mod-card: |
     ha-card {
       transition: box-shadow 0.12s ease, background-color 0.12s ease;
