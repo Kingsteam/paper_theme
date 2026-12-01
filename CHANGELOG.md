@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.1.0 (2026-12-01)
+Ebenen nur noch leicht angedeutet: Helligkeitsstufen enger, Schatten schmäler und schwächer.
+
 ## 3.0.3 (2026-11-30)
 Stand wie 3.0.1, ohne Probe-Zeile. Kein neuer Inhalt.
 
